@@ -3,7 +3,7 @@
   "commit": "2f44b1b0fc980f6a159bd14d2cd5dfe5398f0be2",
   "upstream_repository": "https://github.com/lql341/scnet-hpc",
   "upstream_commit": "0111b222087fbfe2196ca8f205aa35357e542ec8",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "files": {
     "scripts/scnet_credentials.py": {
       "upstream_path": "scripts/scnet_credentials.py",
@@ -19,7 +19,7 @@
   "derivatives": {
     "scripts/scnet_lite.py": {
       "modified": true,
-      "sha256": "82419396a08ec3cfbdebc195638582da3d33638872aacbc829f57b67f3351729",
+      "sha256": "b5c32cb866727d041490511c8c458cd451e20904c02f82ced74b7ee6cbb08d7b",
       "note": "Same embedded adapter as scnet-hashcat 0.2.6; upstream via scnet-hpc."
     }
   }

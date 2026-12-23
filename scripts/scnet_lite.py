@@ -2,7 +2,7 @@
 """Self-contained minimal SCNet OpenAPI client for scnet-hashcat.
 
 This is a trimmed subset of the transport layer from scnet-hpc
-(https://github.com/lql341/scnet-hpc, MIT license, (c) lql341), reduced to the
+(https://github.com/lql341/scnet-hpc, MITNC-1.0, (c) lql341), reduced to the
 endpoints a distributed hashcat run needs:
 
   auth / region discovery / center     submit / job status / cancel

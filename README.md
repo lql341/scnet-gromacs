@@ -342,4 +342,4 @@ agent may be Windows, macOS or Linux:
 This checks scripts and bundled inputs only; it never compiles or runs GROMACS
 locally.
 
-MIT licensed.
+MITNC-1.0 licensed.

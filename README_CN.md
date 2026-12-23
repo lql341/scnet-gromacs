@@ -316,4 +316,4 @@ Windows、macOS 或 Linux：
 
 只检查脚本和 bundled 输入，不在本机编译或运行 GROMACS。
 
-MIT 许可证。
+MITNC-1.0 许可证。

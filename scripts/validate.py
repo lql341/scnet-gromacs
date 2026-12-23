@@ -79,7 +79,7 @@ def check_python_syntax():
 def check_vendor_manifest():
     path = ROOT / "scripts" / "vendor-manifest.json"
     data = json.loads(path.read_text(encoding="utf-8"))
-    if data.get("license") != "MIT" or not data.get("commit"):
+    if data.get("license") != "LicenseRef-MITNC-1.0" or not data.get("commit"):
         raise ValueError("vendor manifest is missing provenance")
     for section in ("files", "derivatives"):
         entries = data.get(section) or {}

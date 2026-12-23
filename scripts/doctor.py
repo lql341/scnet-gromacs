@@ -43,7 +43,6 @@ def find_scnet_hpc(explicit=None):
         [
             ROOT.parent / "scnet-hpc",
             Path.home() / ".codex" / "skills" / "scnet-hpc",
-            Path.home() / ".claude" / "skills" / "scnet-hpc",
             Path.home() / ".agents" / "skills" / "scnet-hpc",
         ]
     )
