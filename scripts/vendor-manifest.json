@@ -2,7 +2,7 @@
   "repository": "https://github.com/lql341/scnet-hashcat",
   "commit": "6c0294477b2fa5ee32e30c36c36e85a444414e2b",
   "upstream_repository": "https://github.com/lql341/scnet-hpc",
-  "upstream_commit": "0111b222087fbfe2196ca8f205aa35357e542ec8",
+  "upstream_commit": "a2e6b79ccab37577b0a722eed2f38ec363f9a5ab",
   "license": "LicenseRef-MITNC-1.0",
   "files": {
     "scripts/scnet_credentials.py": {
